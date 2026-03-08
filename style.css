@@ -1,0 +1,155 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgb(225, 219, 219);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 500px;
+    height:400px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+h1 { text-align: center; color: #333; }
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #71f18f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+ul { list-style: none; padding: 0; }
+
+li {
+    background: #efd9d9;
+    border-bottom: 1px solid #eee;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.delete-btn {
+    background-color: #f35c6b;
+    padding: 15px 10px;
+    font-size: 12px;
+}
+.filter-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.filter-btn {
+    padding: 10px 15px;
+    background-color: #c9dcf0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.filter-btn.active {
+    background-color: #0056b3;
+}
+.search-group {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+ .hidden {
+    display: none;
+ }
+.no-tasks {
+    text-align: center;
+    color: #888;
+    margin-top: 20px;
+}
+.no-tasks.hidden {
+    display: none;
+}
+.password-input {
+    margin-top: 10px;
+}
+.password-input input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.password-input button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ .password-input button:hover {
+    background-color: #0056b3;
+ }
+.password-input input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+.password-input button:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.task-item span {
+    flex: 1;
+    margin-right: 10px;
+}
+.task-item button {
+    background-color:#f35c6b;
+    padding: 15px 10px;
+    font-size: 12px;
+}
+.task-item button:hover {
+    background-color: #c82333;
+}
